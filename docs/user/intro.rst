@@ -63,7 +63,7 @@ Extensible Authentication
 With some additional work, it is possible to leverage the rich ecosystem
 of Django third party apps to implement the following:
 
-- Possibility to log in in the admin interface via authentication schemes
+- Possibility to log in to the admin interface via authentication schemes
   like OAuth, SAML, MS Azure Authentication, etc.
 - Support multi-factor authentication (MFA).
 
