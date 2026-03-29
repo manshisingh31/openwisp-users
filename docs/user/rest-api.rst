@@ -159,7 +159,7 @@ Add Email Address
 
 .. code-block:: text
 
-    POST/api/v1/users/user/{id}/email/
+    POST /api/v1/users/user/{id}/email/
 
 Get Email Address
 ~~~~~~~~~~~~~~~~~
