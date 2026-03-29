@@ -71,7 +71,7 @@ tested by :ref:`the authentication backend of OpenWISP Users
 
 Each prefix will be prepended to the username string automatically and
 parsed with the ``phonenumbers`` library to find out if the result is a
-valid number of not.
+valid number or not.
 
 This allows users to log in by using only the national phone number,
 without having to specify the international prefix.
