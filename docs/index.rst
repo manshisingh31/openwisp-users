@@ -13,7 +13,7 @@ supporting different authentication schemes, implementing multi-tenancy
 for allowing multiple organizations to be managed by different users
 within a single OpenWISP instance and more.
 
-For a full introduction please refer to :doc:`user/intro`.
+For a full introduction, please refer to :doc:`user/intro`.
 
 The following diagram illustrates the role of the Users module within the
 OpenWISP architecture.
